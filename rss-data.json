@@ -1,5 +1,40 @@
 [
   {
+    "title": "ロボット動作を2.4倍に高速化 富士通のフィジカルAI基盤",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news036.html",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "旧オムロン電子部品事業「Aratas」、製造装置向けセンサー群開発に意欲",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news067.html",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "「Rapidus DREAM」発表 デジタルファブで設計支援を加速",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news046.html",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "トラックで移動する半導体工場！ 「モバイルファブ」をお披露目",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news044.html",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "Rapidusに求めたい情報発信の誠実さ",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news063.html",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "検査速度が2倍、近赤外線ウエハー検査装置 量産ライン導入も",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news033.html",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "インド最大のSiC基板工場建設へ、Infineonが材料大手に技術提供",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news057.html",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
+  },
+  {
     "title": "TOPPAN、次世代FC-BGA基板をシンガポールで増産",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/10/news034.html",
     "pubDate": "Thu, 10 Dec 2026 00:00:00 +0900"
@@ -25,43 +60,8 @@
     "pubDate": "Wed, 09 Dec 2026 00:00:00 +0900"
   },
   {
-    "title": "焦点距離104.5μmのメタレンズ ARコンタクトレンズへ",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/09/news035.html",
-    "pubDate": "Wed, 09 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "部品からシステムへ、耐量子暗号対応も InfineonのエッジAI戦略",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/09/news052.html",
-    "pubDate": "Wed, 09 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "50回目のSEMICON Japan、半導体の過去／未来を見る特別企画も",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/09/news053.html",
-    "pubDate": "Wed, 09 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "大面積パッケージ向け感光性ポリイミドをフィルム化、富士フイルム",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/09/news032.html",
-    "pubDate": "Wed, 09 Dec 2026 00:00:00 +0900"
-  },
-  {
     "title": "米国NAND工場建設を断念 対中輸出規制で揺れるSK hynix",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news092.html",
     "pubDate": "Tue, 08 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "onsemi、AI向け売上高倍増でも主力は車載 共通の課題「電力密度」に挑む",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news093.html",
-    "pubDate": "Tue, 08 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "放熱設計に新提案 熱を「横に」逃がしてモジュールも超小型化",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news079.html",
-    "pubDate": "Tue, 08 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "2026年7月期上期 国内半導体商社 業績まとめ",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/03/news042.html",
-    "pubDate": "Thu, 03 Dec 2026 00:00:00 +0900"
   }
 ]
