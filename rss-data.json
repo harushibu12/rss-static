@@ -1,12 +1,52 @@
 [
   {
-    "title": "半導体を「供給される国」にならないために 甘利氏と小林氏が語る日本の戦略",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/14/news048.html",
-    "pubDate": "Mon, 14 Dec 2026 00:00:00 +0900"
+    "title": "メモリ不足の緩和は2027年後半か WSTS秋季予測とNVIDIAを巡るリスク",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news047.html",
+    "pubDate": "Tue, 15 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "ソニーがCIS向け新CoW積層技術、センサーウエハー裏面に複数ロジックチップ集積",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news081.html",
+    "pubDate": "Tue, 15 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "ルネサスがシャープ亀山第2工場買収 「世界の亀山」、パワー半導体の生産拠点に",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news077.html",
+    "pubDate": "Tue, 15 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "ソフト追加でローカル5Gの上り通信遅延を約7分の1に 東大と東芝",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news024.html",
+    "pubDate": "Tue, 15 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "産業機器や家電の電磁波ノイズから発電、アース不要の方式も ソニー",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news037.html",
+    "pubDate": "Tue, 15 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "「小型化」が強み 住友化学が開発中の光電融合向け新材料「KNN」とは？",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news038.html",
+    "pubDate": "Tue, 15 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "荏原製作所、タタと協業 インドの半導体産業構築へ",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news023.html",
+    "pubDate": "Tue, 15 Dec 2026 00:00:00 +0900"
   },
   {
     "title": "トランジスタ特性の変動を抑制 5G／6G向けGaN HEMT",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/14/news020.html",
+    "pubDate": "Mon, 14 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "33メーカーのロボットを共通UIで操作 フィジカルAIの導入を支援",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/14/news049.html",
+    "pubDate": "Mon, 14 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "半導体を「供給される国」にならないために 甘利氏と小林氏が語る日本の戦略",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/14/news048.html",
     "pubDate": "Mon, 14 Dec 2026 00:00:00 +0900"
   },
   {
@@ -20,48 +60,8 @@
     "pubDate": "Mon, 14 Dec 2026 00:00:00 +0900"
   },
   {
-    "title": "33メーカーのロボットを共通UIで操作 フィジカルAIの導入を支援",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/14/news049.html",
-    "pubDate": "Mon, 14 Dec 2026 00:00:00 +0900"
-  },
-  {
     "title": "世界半導体売上高は20カ月連続で前月比増 中国のみ減少",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/14/news035.html",
     "pubDate": "Mon, 14 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "半導体装置市場は28年に2790億ドルへ Rapidusはチップレット披露",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/12/news010.html",
-    "pubDate": "Sat, 12 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "ロボット動作を2.4倍に高速化 富士通のフィジカルAI基盤",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news036.html",
-    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "Rapidusに求めたい情報発信の誠実さ",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news063.html",
-    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "旧オムロン電子部品事業「Aratas」、製造装置向けセンサー群開発に意欲",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news067.html",
-    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "「Rapidus DREAM」発表 デジタルファブで設計支援を加速",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news046.html",
-    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "トラックで移動する半導体工場！ 「モバイルファブ」をお披露目",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news044.html",
-    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "AIを活用する次世代の自動運転と自動運転のキーデバイス",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/10/news092.html",
-    "pubDate": "Thu, 10 Dec 2026 00:00:00 +0900"
   }
 ]
