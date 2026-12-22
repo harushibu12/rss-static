@@ -1,5 +1,35 @@
 [
   {
+    "title": "ADASユニットを分解 フィジカルAIで見えてきた「米＆中」の構図",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news009.html",
+    "pubDate": "Thu, 24 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "半導体市場「2兆ドル」時代 需要シグナルを正しく見抜くには",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news089.html",
+    "pubDate": "Tue, 22 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "パナソニック、積水化学が事業開始 26年ペロブスカイト太陽電池動向",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news075.html",
+    "pubDate": "Tue, 22 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "ルネサス、R-Carでヒューマノイドの「頭脳」へ ロボティクス事業を本格化",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news024.html",
+    "pubDate": "Tue, 22 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "車載機器を作る前に電波障害を予測、ノイズ再現モデルを無償提供",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news036.html",
+    "pubDate": "Tue, 22 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "半導体市場はどこまで伸びる？ 2026年の市場予測総まとめ",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news068.html",
+    "pubDate": "Tue, 22 Dec 2026 00:00:00 +0900"
+  },
+  {
     "title": "GaNパワー半導体の普及へ一歩、低欠陥の6インチ基板を開発",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news033.html",
     "pubDate": "Tue, 22 Dec 2026 00:00:00 +0900"
@@ -8,6 +38,16 @@
     "title": "中国企業、積層せずにイメージセンサー高性能化 新構造開発で",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news058.html",
     "pubDate": "Tue, 22 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "「緊急停止の判断」も「負荷の見積もり」もできなかったエンジニア――私が「うつ」になるまで",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news042.html",
+    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "理にかなっているが「大ばくち」の危うさも MarvellのLumentum買収を深掘り",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news040.html",
+    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
   },
   {
     "title": "キオクシア 熱を利用して「劣化から自己再生」する宇宙用SSD開発へ",
@@ -20,48 +60,8 @@
     "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
   },
   {
-    "title": "「緊急停止の判断」も「負荷の見積もり」もできなかったエンジニア――私が「うつ」になるまで",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news042.html",
-    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
-  },
-  {
     "title": "200℃の熱や薬品にも耐える、インフラ検査向け透視センサー",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news036.html",
     "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "太陽誘電、4Dレーダー向けミリ波デバイスで新規事業模索 AI向けMLCCも",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news048.html",
-    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "小型化しつつ音は大進化！ ロームの最新オーディオDACを聴いてきた",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news057.html",
-    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "理にかなっているが「大ばくち」の危うさも MarvellのLumentum買収を深掘り",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news040.html",
-    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "レーザーで炭素を変質させ回路形成 ダイヤモンドインターポーザーとは",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news038.html",
-    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "船舶と建設機械に広がる電動化",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news039.html",
-    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "スタンプで電極を貼る！ フレキシブル電子デバイスの低コスト化へ",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news035.html",
-    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "ルネサスが亀山第2工場買収へ 米国で相次ぐ半導体投資",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/18/news104.html",
-    "pubDate": "Fri, 18 Dec 2026 00:00:00 +0900"
   }
 ]
