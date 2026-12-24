@@ -1,17 +1,32 @@
 [
   {
+    "title": "半導体の進化を支えるテスト技術の最前線 「SemiTest 2027」開催！",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news033.html",
+    "pubDate": "Fri, 25 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "創業者の退場、相次ぐ不正発覚――ニデックの2026年を振り返る",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news045.html",
+    "pubDate": "Thu, 24 Dec 2026 00:00:00 +0900"
+  },
+  {
+    "title": "2027年のHBM出荷、Samsungが逆転首位へ シェア40％に",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news040.html",
+    "pubDate": "Thu, 24 Dec 2026 00:00:00 +0900"
+  },
+  {
     "title": "ADASユニットを分解 フィジカルAIで見えてきた「米＆中」の構図",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news009.html",
     "pubDate": "Thu, 24 Dec 2026 00:00:00 +0900"
   },
   {
-    "title": "「スーパーサイクルに入った」2026年のキオクシアを振り返る",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news054.html",
+    "title": "次世代「ix Industrial」コネクター、米粒よりも小さい検査用プローブ ヒロセ電機が展示",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news073.html",
     "pubDate": "Wed, 23 Dec 2026 00:00:00 +0900"
   },
   {
-    "title": "次世代「ix Industrial」コネクター、米粒よりも小さい検査用プローブ ヒロセ電機が展示",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news073.html",
+    "title": "電力網への接続を待たず稼働も 日立のモジュール型AIデータセンター",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news031.html",
     "pubDate": "Wed, 23 Dec 2026 00:00:00 +0900"
   },
   {
@@ -25,8 +40,8 @@
     "pubDate": "Wed, 23 Dec 2026 00:00:00 +0900"
   },
   {
-    "title": "電力網への接続を待たず稼働も 日立のモジュール型AIデータセンター",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news031.html",
+    "title": "「スーパーサイクルに入った」2026年のキオクシアを振り返る",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news054.html",
     "pubDate": "Wed, 23 Dec 2026 00:00:00 +0900"
   },
   {
@@ -48,20 +63,5 @@
     "title": "パナソニック、積水化学が事業開始 26年ペロブスカイト太陽電池動向",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news075.html",
     "pubDate": "Tue, 22 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "車載機器を作る前に電波障害を予測、ノイズ再現モデルを無償提供",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news036.html",
-    "pubDate": "Tue, 22 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "ルネサス、R-Carでヒューマノイドの「頭脳」へ ロボティクス事業を本格化",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news024.html",
-    "pubDate": "Tue, 22 Dec 2026 00:00:00 +0900"
-  },
-  {
-    "title": "「緊急停止の判断」も「負荷の見積もり」もできなかったエンジニア――私が「うつ」になるまで",
-    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news042.html",
-    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0900"
   }
 ]
